@@ -1,4 +1,4 @@
-# CAPSTONE MVPS rough draft
+# CAPSTONE MVPS
 ### Planned technologies
 <li>AWS image hosting
 <li>flask-socket.io for live online multiplayer
