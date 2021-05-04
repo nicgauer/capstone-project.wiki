@@ -2,7 +2,7 @@
 ### Planned technologies
 <li>AWS image hosting
 <li>flask-socket.io for live online multiplayer
-<li>bonus -> paypal api
+<li>paypal API
 
 ## Auth and Social
 
