@@ -1,1 +1,1 @@
-![Database Schema](plans/capstone-gi-oh.pdf)
+![Database Schema](https://github.com/nicgauer/capstone-project/blob/master/plans/capstone-gi-oh.png?raw=true)
