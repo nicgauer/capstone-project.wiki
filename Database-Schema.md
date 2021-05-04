@@ -1,0 +1,1 @@
+![Database Schema](plans/capstone-gi-oh.pdf)
